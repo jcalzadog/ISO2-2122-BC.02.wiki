@@ -10,3 +10,5 @@ Los organizadores del proyecto son:
 * Enrique Rubio Gonzalo
 * Diego Alba Ruiz
 * Alejandro Paniagua Rodriguez
+
+# [2. Diario de Laboratorio](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/Diario-de-Laboratorio) 
