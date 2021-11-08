@@ -20,4 +20,4 @@ En este apartado podemos obtener la información de lo que hemos aprendido en la
 
 En este apartado podemos encontrar todas las actas realizadas a lo largo de nuestro proyecto GEPI. Podemos observar todas las decisiones tomadas y tener así documentación desde el principio para posibles cambios.
 
-##[3. Planificación del PUD](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/3.-Planificaci%C3%B3n-del-PUD)
+## [3. Planificación del PUD](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/3.-Planificaci%C3%B3n-del-PUD)
