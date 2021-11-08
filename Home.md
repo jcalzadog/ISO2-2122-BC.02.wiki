@@ -5,12 +5,12 @@ Aqui podras obtener informacion acerca de nuestro proyecto GEPI, (completar...)
 # Miembros del equipo
 
 Los organizadores del proyecto son:
-* Jesus Calzado Gonzalez
-* Clara Sacedon Ortega
 * Maria Victoria Alcazar Clemente
-* Enrique Rubio Gonzalo
-* Diego Alba Ruiz
 * Alejandro Paniagua Rodriguez
+* Jesus Calzado Gonzalez
+* Enrique Rubio Gonzalo
+* Clara Sacedon Ortega
+* Diego Alba Ruiz
 
 ## [1. Diario de Laboratorio](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/1.-Diario-de-Laboratorio)
 
