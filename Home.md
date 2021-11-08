@@ -1,7 +1,8 @@
-# ¡Bienvenido a GEPI! 
+# Introducción 
 
 Aqui podras obtener informacion acerca de nuestro proyecto GEPI, (completar...)
 
+## Miembros del equipo
 
 Los organizadores del proyecto son:
 * Jesus Calzado Gonzalez
