@@ -16,4 +16,4 @@ Los organizadores del proyecto son:
 
 ##  [2. Actas](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/2.-Actas)
 
-En este apartado podemos encontrar todas las actas realizadas a lo largo de nuestro proyecto GEPI.Podemos observar todas las decisiones tomadas y tener así documentación desde el principio para posibles cambios.
+En este apartado podemos encontrar todas las actas realizadas a lo largo de nuestro proyecto GEPI. Podemos observar todas las decisiones tomadas y tener así documentación desde el principio para posibles cambios.
