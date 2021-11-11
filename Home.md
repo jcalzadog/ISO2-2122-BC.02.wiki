@@ -14,7 +14,7 @@ Los organizadores del proyecto son:
 
 ## [1. Diario de Laboratorio](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/1.-Diario-de-Laboratorio)
 
-En este apartado podemos obtener la información de lo que hemos aprendido en las sesiones de laboratorio, detalladamente un resumen de dicha sesión.
+En este apartado podemos obtener la información de lo que hemos aprendido en las sesiones de laboratorio, detalladamente un resumen de dicha sesión. Nos puede servir por si surge alguna duda y poderla revolver rapidamente, ya que hay anotado todo lo que se hace cada semana en las sesiones de laboratorio.
 
 ## [2. Actas](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/2.-Actas)
 
