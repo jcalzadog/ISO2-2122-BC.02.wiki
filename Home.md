@@ -32,7 +32,7 @@ En este apartado podemos encontrar todas las actas realizadas a lo largo de nues
 
 
 
-## [6. Gestión de la configuración](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/5.-Calidad-del-Producto-y-Procesos-Software)
+## [6. Gestión de la configuración](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/6.-Gesti%C3%B3n-de-la-configuraci%C3%B3n)
 
 
 
