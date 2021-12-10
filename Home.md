@@ -24,6 +24,6 @@ En este apartado podemos encontrar todas las actas realizadas a lo largo de nues
 
 
 
-##[4. Proceso unificado de desarrollo](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/4.-Proceso-Unificado-de-Desarrollo.)
+## [4. Proceso unificado de desarrollo](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/4.-Proceso-Unificado-de-Desarrollo.)
 
 
