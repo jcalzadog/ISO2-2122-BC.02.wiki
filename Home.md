@@ -31,3 +31,23 @@ En este apartado podemos encontrar todas las actas realizadas a lo largo de nues
 ## [5. Calidad del producto y procesos software](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/5.-Calidad-del-Producto-y-Procesos-Software)
 
 
+
+## [6. Gestión de la configuración](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/5.-Calidad-del-Producto-y-Procesos-Software)
+
+
+
+## [7. Gestión del mantenimiento]()
+
+
+
+## [8. Gestión de testing]()
+
+
+
+## [MANUAL DE USUARIO]()
+
+
+
+## [COMPETENCIAS ADQUIRIDAS]()
+
+
