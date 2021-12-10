@@ -40,7 +40,7 @@ En este apartado podemos encontrar todas las actas realizadas a lo largo de nues
 
 
 
-## [8. Gestión de testing]()
+## [8. Gestión de testing](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/8.-Gesti%C3%B3n-de-testing)
 
 
 
