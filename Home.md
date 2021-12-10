@@ -48,6 +48,6 @@ En este apartado podemos encontrar todas las actas realizadas a lo largo de nues
 
 
 
-## [COMPETENCIAS ADQUIRIDAS]()
+## [COMPETENCIAS ADQUIRIDAS](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/COMPETENCIAS-ADQUIRIDAS)
 
 
