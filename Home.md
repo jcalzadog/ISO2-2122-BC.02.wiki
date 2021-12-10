@@ -36,7 +36,7 @@ En este apartado podemos encontrar todas las actas realizadas a lo largo de nues
 
 
 
-## [7. Gestión del mantenimiento]()
+## [7. Gestión del mantenimiento](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/7.-Gesti%C3%B3n-del-mantenimiento)
 
 
 
