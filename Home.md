@@ -51,3 +51,5 @@ En este apartado podemos obtener la información referente a la Gestión de la C
 ## [COMPETENCIAS ADQUIRIDAS](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/COMPETENCIAS-ADQUIRIDAS)
 
 
+
+## [AUTOEVALUACIÓN]
