@@ -1,5 +1,8 @@
 # ¡Bienvenido a la Wiki del equipo BC.02!
 
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/LOGO%20GEPI.png)
+
 En esta Wiki podrás encontrar documentación sobre el diario de laboratorio en el que hemos ido plasmando todas las explicaciones y recursos para la creación de este proyecto, las actas del equipo donde hemos documentado cada decisión y en general todas las acciones acerca del desarrollo del mismo. También hemos incluido enlaces en cada apartado para que se pueda acceder directamente a cada documento y verlo en profundidad.
 
 ## Miembros del equipo
