@@ -31,13 +31,6 @@ Con la realización de este proyecto he conseguido tener una idea más realista 
 ## Competencias teóricas
 
 
-# Jesús Calzado Gonzalez 
-
-## Competencias tecnológicas aprendidas
-
-## Competencias teóricas
-
-
 # Enrique Rubio Gonzalo
 
 ## Competencias tecnológicas aprendidas
