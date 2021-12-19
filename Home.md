@@ -26,7 +26,7 @@ En este apartado podemos encontrar la planificación del PUD con la sucesión de
 
 ## [4. Proceso unificado de desarrollo](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/4.-Proceso-Unificado-de-Desarrollo.)
 
-
+En este apartado podemos encontrar las distintas  iteraciones de este proyecto y el detalle de cada uno de sus fases : Requisitos, Análisis, Diseño e Implementación. 
 
 ## [5. Calidad del producto y procesos software](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/5.-Calidad-del-Producto-y-Procesos-Software)
 
