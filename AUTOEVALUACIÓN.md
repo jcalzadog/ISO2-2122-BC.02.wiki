@@ -9,4 +9,4 @@
 
 Como grupo consideramos que hemos trabajado todos los miembros del equipo equitativamente ya que hemos contribuido en todas las partes del proyecto aportando nuestros conocimientos.Hemos tenido una comunicación fluida lo que nos ha permitido desarrollar el proyecto entendiéndolo todos y ayudándonos mutuamente.
 
-En conclusión,nos sentimos satisfechos con nuestro trabajo, pero pensamos que nos ha faltado tiempo debido a que teníamos trabajos y exámenes de otras asignaturas.
+En conclusión, nos sentimos satisfechos con nuestro trabajo, pero pensamos que nos ha faltado tiempo debido a que teníamos trabajos y exámenes de otras asignaturas.
