@@ -22,7 +22,7 @@ En este apartado podemos encontrar todas las actas realizadas a lo largo de nues
 
 ## [3. Planificación del PUD](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/3.-Planificaci%C3%B3n-del-PUD)
 
-
+En este apartado podemos encontrar la planificación del PUD con la sucesión de cambios que tuvieron lugar a lo largo del proyecto.
 
 ## [4. Proceso unificado de desarrollo](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/4.-Proceso-Unificado-de-Desarrollo.)
 
