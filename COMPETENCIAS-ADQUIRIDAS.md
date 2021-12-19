@@ -15,6 +15,7 @@ Con la realización de este proyecto he conseguido tener una idea más realista 
 ## Competencias teóricas
 
 * Realización de planificaciones con solapamiento.
+* Análisis de requisitos y todas las planificaciones del proceso unificado de desarrollo.
 
 
 # Alejandro Paniagua Rodríguez
@@ -45,9 +46,24 @@ Con la realización de este proyecto he conseguido tener una idea más realista 
 
 # Clara Sacedón Ortega 
 
+Este proyecto me ha permitido aprender a usar la herramienta GitHub y comprender todo el proceso unificado de desarrollo de un software así como aumentar mi capacidad de trabajo en equipo.
+
+
 ## Competencias tecnológicas aprendidas
 
+* Uso de git por medio del IDE de NetBeans.
+* Recordar conceptos de Ingeniería del Software I.
+* Utilización de GitHub.
+* Desarrollar un proyecto en Java con módulos Maven.
+* Seguir una buena gestión de pruebas.
+
+
 ## Competencias teóricas
+
+
+* Realización de planificaciones con solapamiento.
+* He aprendido a realizar testing
+* Análisis de requisitos y todas las planificaciones del proceso unificado de desarrollo.
 
 
 # Diego Alba Ruiz
