@@ -2,6 +2,7 @@
 
 Con la realización de este proyecto he conseguido tener una idea más realista acerca del desarrollo de software y aprender mucho más a utilizar GitHub. 
 
+
 ## Competencias tecnológicas aprendidas
 
 * Uso de git por medio del IDE de NetBeans.
@@ -16,10 +17,11 @@ Con la realización de este proyecto he conseguido tener una idea más realista 
 * Realización de planificaciones con solapamiento.
 
 
-
 # Alejandro Paniagua Rodríguez
 
+
 ## Competencias tecnológicas aprendidas
+
 
 ## Competencias teóricas
 
@@ -28,12 +30,15 @@ Con la realización de este proyecto he conseguido tener una idea más realista 
 
 ## Competencias tecnológicas aprendidas
 
+
 ## Competencias teóricas
 
 
 # Enrique Rubio Gonzalo
 
+
 ## Competencias tecnológicas aprendidas
+
 
 ## Competencias teóricas
 
@@ -47,7 +52,9 @@ Con la realización de este proyecto he conseguido tener una idea más realista 
 
 # Diego Alba Ruiz
 
+
 ## Competencias tecnológicas aprendidas
+
 
 ## Competencias teóricas
 
