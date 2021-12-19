@@ -6,7 +6,7 @@ Con la realización de este proyecto he conseguido tener una idea más realista 
 
 * Uso de git por medio del IDE de NetBeans.
 * Seguir una metodología de desarrollo PUD (Proceso Unificado de Desarrollo) y realizar su planificación.
-* Refrescar conceptos de Ingeniería del Software.
+* Refrescar conceptos de Ingeniería del Software I.
 * Uso y manejo de GitHub.
 * Desarrollar un proyecto en Java con módulos Maven.
 
