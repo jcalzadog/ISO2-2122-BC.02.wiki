@@ -7,9 +7,10 @@
 | CLARA SACEDÓN ORTEGA   | 02598786Q | 16.67 |
 | DIEGO ALBA RUIZ  | 06286705T | 16.67 |
 
+
 Como grupo consideramos que hemos trabajado todos los miembros del equipo equitativamente ya que hemos contribuido en todas las partes del proyecto aportando nuestros conocimientos.Hemos tenido una comunicación fluida lo que nos ha permitido desarrollar el proyecto entendiéndolo todos y ayudándonos mutuamente.
 
-Ver en detalle : [Competencias adquiridas](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/COMPETENCIAS-ADQUIRIDAS)
+_Ver en detalle : [Competencias adquiridas](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/COMPETENCIAS-ADQUIRIDAS)_
 
 En conclusión, nos sentimos satisfechos con nuestro trabajo, pero pensamos que nos ha faltado tiempo debido a que teníamos trabajos y exámenes de otras asignaturas.
 
