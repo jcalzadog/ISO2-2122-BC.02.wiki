@@ -1,1 +1,96 @@
-Insertar PDFs
+Puede ver el manual de usuario a continuación o descargarlo en formato PDF [aquí]().
+
+Se explica detalladamente cómo utilizar GEPI, nuestro sistema de gestión de pacientes con enfermedades infectocontagiosas para el SESCAM.
+
+Primero, se mostrará un menú donde se informará al usuario de las opciones disponibles que podrá realizar, además del logo y el nombre de la aplicación. Cada botón corresponde con un apartado del enunciado.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Inicio.png)
+
+# BOTÓN 1: GESTIÓN
+
+Seleccionamos la opción desea en el desplegable para poder ver el listado de enfermedades, campañas o estudios con todas sus características.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Gestion.png)
+
+# BOTÓN 2: SEGUIMIENTO
+
+Al presionar el botón “Seguimiento” se abre otra ventana con la información de todas las personas registradas en la base de datos. 
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Seguimiento.png)
+
+Para agregar una persona nueva clicamos en el botón “Añadir Persona”
+
+Introducimos el DNI SIN LETRA junto con el resto de los datos. 
+
+Como el DNI es SIN LETRA, si intentamos meter una no lo va a permitir, al igual que pasa con el teléfono.
+
+La fecha de nacimiento debe tener el formato AA-MM-DD. Por ejemplo, 25-07-1972.
+
+Para registrar en la base de datos pulsamos el botón “Guardar”.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Aniadir%20Personas.png)
+
+Todos los campos son obligatorios por lo que si queda algún campo vacío, el programa avisará al usuario mediante una ventana de error.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Mensaje%20Error%20A%C3%B1adir%20Personas%20Seguimiento.png)
+
+En la ventana de seguimiento también podemos relacionar a dos o más personas en caso de necesidad por contagio. Para ello seleccionamos la primera persona en la tabla pinchando sobre ella y, después, presionamos el botón “Establecer Contactos”.
+
+En la siguiente ventana que se abre seleccionamos las personas con las que ha tenido un contacto estrecho. Si son varias las podemos relacionar a la vez haciendo _ctrl + click_ al pinchar en ellas.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Establecer%20Contacto.png)
+
+Se puede observar que si una persona ya tiene establecido contacto con otras, estas no salen disponibles en la lista para evitar una duplicación.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Establecer%20Contacto%20Nuevo.png)
+
+Al final, pulsamos el botón “Establecer Contacto” para que quede registrado en la base de datos. Podemos ver el resultado pulsando el botón “Visualizar Contactos” de la ventana Seguimiento.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Contactos%20de%20la%20%20persona.png)
+
+Si intentamos acceder a los contactos de una persona o crear nuevas relaciones sin seleccionar una saltará un mensaje de error.
+
+Aparece la misma ventana si intentamos establecer contactos sin seleccionar ninguna fila.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Mensaje%20Error%20Contactos%20Personas.png)
+
+Además, en la primera ventana de este apartado, Seguimiento, hay un botón que sirve para actualizar los datos de la tabla.
+
+# BOTÓN 3
+
+Si volvemos a la ventana de inicio y pulsamos el botón “Vacunas”, aparece una ventana con varias pestañas. En la primera, podemos añadir una nueva campaña a la base de datos seleccionando el tipo de campaña en el desplegable e introduciendo los demás datos.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Vacunas%20Campa%C3%B1a.png)
+
+En la pestaña “Vacunas” podemos registrar la cantidad disponible.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Vacunas%20Vacunas.png)
+
+En “Personas” podemos consultar la información de todas las personas registradas (si están vacunas, en confinamiento, son vulnerables…).
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Vacunas%20Personas.png)
+
+Por último, en la pestaña “SMS” tenemos la opción de seleccionar una campaña en la lista de la izquierda y enviar un mensaje de texto a las personas objetivo de dicha campaña.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Vacunas%20SMS.png)
+
+Después de seleccionar la campaña y darle a enviar, el programa muestra un mensaje de confirmación.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Vacunas%20Confirmacion%20SMS.png)
+
+Si no hubiésemos seleccionado la campaña, nos saltaría un mensaje de error.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Vacunas%20Seleccionar%20Campa%C3%B1a%20Error.png)
+
+
+# BOTÓN 4
+
+Esta opción solo está disponible para los directivos del SESCAM. Por eso, debes introducir la contraseña de seguridad para poder acceder a ellas.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Autentificacion.png)
+
+
+
+# ¿CÓMO EJECUTAR LA APLICACIÓN?
+
+
