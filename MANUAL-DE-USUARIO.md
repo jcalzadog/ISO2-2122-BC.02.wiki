@@ -1,6 +1,8 @@
-Puede ver el manual de usuario a continuación o descargarlo en formato PDF [aquí]().
 
-Se explica detalladamente cómo utilizar GEPI, nuestro sistema de gestión de pacientes con enfermedades infectocontagiosas para el SESCAM.
+> **__Puede consultar el manual de usuario a continuación o descargarlo en formato PDF [aquí]().__**
+
+
+En este manual se explica detalladamente cómo utilizar GEPI, nuestro sistema de gestión de pacientes con enfermedades infectocontagiosas para el SESCAM.
 
 Primero, se mostrará un menú donde se informará al usuario de las opciones disponibles que podrá realizar, además del logo y el nombre de la aplicación. Cada botón corresponde con un apartado del enunciado.
 
