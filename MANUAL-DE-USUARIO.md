@@ -22,13 +22,13 @@ Al presionar el botón “Seguimiento” se abre otra ventana con la informació
 
 Para agregar una persona nueva clicamos en el botón “Añadir Persona”
 
-Introducimos el DNI SIN LETRA junto con el resto de los datos. 
+* Introducimos el DNI SIN LETRA junto con el resto de los datos. 
 
-Como el DNI es SIN LETRA, si intentamos meter una no lo va a permitir, al igual que pasa con el teléfono.
+* Como el DNI es SIN LETRA, si intentamos meter una no lo va a permitir, al igual que pasa con el teléfono.
 
-La fecha de nacimiento debe tener el formato AA-MM-DD. Por ejemplo, 25-07-1972.
+* La fecha de nacimiento debe tener el formato AA-MM-DD. Por ejemplo, 25-07-1972.
 
-Para registrar en la base de datos pulsamos el botón “Guardar”.
+Para registrarlo en la base de datos pulsamos el botón “Guardar”.
 
 ![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Aniadir%20Personas.png)
 
