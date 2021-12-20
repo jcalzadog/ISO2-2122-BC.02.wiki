@@ -39,11 +39,11 @@ En este apartado podemos obtener la información referente a la Gestión de la C
 
 
 
-## [7. Gestión del mantenimiento](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/7.-Gesti%C3%B3n-del-mantenimiento)
+## [7. Gestión de testing](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/8.-Gesti%C3%B3n-de-testing)
 
 
 
-## [8. Gestión de testing](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/8.-Gesti%C3%B3n-de-testing)
+## [8. Gestión del mantenimiento](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/7.-Gesti%C3%B3n-del-mantenimiento)
 
 
 
