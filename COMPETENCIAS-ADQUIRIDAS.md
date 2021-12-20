@@ -37,33 +37,39 @@ Con la realización de este proyecto he conseguido tener una idea más realista 
 
 # Enrique Rubio Gonzalo
 
+Gracias a este proyecto he aprendido a hacer una implementación eficiente utilizando diversas herramientas como Git o Maven, hacer una planificación idónea y a mejorar mi capacidad de trabajar en equipo. 
+
 
 ## Competencias tecnológicas aprendidas
 
+* Uso de git por medio del IDE NetBeans.
+* Desarrollar un proyecto en Java con módulos Maven.
+* Seguir un proceso de gestión de cambios adecuado.
+
 
 ## Competencias teóricas
+
+* Branching (proceso de ramificación) y control de versiones.
+* Gestión de pruebas.
 
 
 # Clara Sacedón Ortega 
 
-Este proyecto me ha permitido aprender a usar la herramienta GitHub y comprender todo el proceso unificado de desarrollo de un software así como aumentar mi capacidad de trabajo en equipo.
+Este proyecto me ha permitido aprender a usar la herramienta GitHub y comprender todo el Proceso Unificado de Desarrollo de un software, así como aumentar mi capacidad de trabajo en equipo.
 
 
 ## Competencias tecnológicas aprendidas
 
-* Uso de git por medio del IDE de NetBeans.
 * Recordar conceptos de Ingeniería del Software I.
-* Utilización de GitHub.
+* Uso de git por medio del IDE NetBeans.
 * Desarrollar un proyecto en Java con módulos Maven.
-* Seguir una buena gestión de pruebas.
+* Empleo de GitHub.
 
 
 ## Competencias teóricas
 
-
-* Realización de planificaciones con solapamiento.
-* He aprendido a realizar testing
-* Análisis de requisitos y todas las planificaciones del proceso unificado de desarrollo.
+* Llevar a cabo una buena gestión de pruebas.
+* Hacer un correcto análisis de requisitos y realizar todas las planificaciones del Proceso Unificado de Desarrollo.
 
 
 # Diego Alba Ruiz
