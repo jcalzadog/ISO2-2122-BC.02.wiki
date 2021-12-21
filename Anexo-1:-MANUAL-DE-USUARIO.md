@@ -1,5 +1,5 @@
 
-> **__Puede consultar el manual de usuario a continuación o descargarlo en formato PDF [aquí]().__**
+> ***Puede consultar el manual de usuario a continuación o descargarlo en formato PDF [aquí]().***
 
 
 En este manual se explica detalladamente cómo utilizar GEPI, nuestro sistema de gestión de pacientes con enfermedades infectocontagiosas para el SESCAM.
@@ -8,11 +8,13 @@ Primero, se mostrará un menú donde se informará al usuario de las opciones di
 
 ![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Inicio.png)
 
+
 # BOTÓN 1: GESTIÓN
 
 Seleccionamos la opción desea en el desplegable para poder ver el listado de enfermedades, campañas o estudios con todas sus características.
 
 ![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Gestion.png)
+
 
 # BOTÓN 2: SEGUIMIENTO
 
@@ -58,6 +60,7 @@ Aparece la misma ventana si intentamos establecer contactos sin seleccionar ning
 
 Además, en la primera ventana de este apartado, Seguimiento, hay un botón que sirve para actualizar los datos de la tabla.
 
+
 # BOTÓN 3: VACUNAS
 
 Si volvemos a la ventana de inicio y pulsamos el botón “Vacunas”, aparece una ventana con varias pestañas. En la primera, podemos añadir una nueva campaña a la base de datos seleccionando el tipo de campaña en el desplegable e introduciendo los demás datos.
@@ -95,6 +98,28 @@ Si la contraseña no es correcta, saltará un mensaje de aviso y no le permitir�
 
 ![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Estadisticas%20Error%20Contrasena.png)
 
+Una vez dentro, aparecen varias pestañas. En la primera se muestran las estadísticas generales.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Estadisticas%20Generales.png)
+
+En la segunda se indica el número de enfermedades infectocontagiosas catalogadas, que aparecen en la lista de la izquierda. Si pinchamos en una de ellas, aparecen el número de contagios por fecha. 
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Estadisticas%20Enfermedades.png)
+
+Abajo aparece una estadística visual del nivel de contagios en cada trimestre del año.
+Si pinchamos en el botón “Leyenda”, se explica el significado de cada uno de los colores.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Estadisticas%20Leyenda.png)
+
+En la pestaña “Campañas” se muestran el número de campañas informativas y de vacunación que se han realizado para cada una de las enfermedades. Sólo hay que seleccionar la enfermedad de la que se quieren ver los datos en la lista de la izquierda.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Estadisticas%20Campa%C3%B1as.png)
+
+En la siguiente pestaña, “Vacunas”, se pueden consultar todas las vacunas que existen para cada enfermedad y el número de unidades disponibles de cada una de ellas.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Estadisticas%20Vacunas.png)
+
+Para finalizar, en la pestaña “Relaciones y Previsiones” ...
 
 
 # ¿CÓMO EJECUTAR LA APLICACIÓN?
