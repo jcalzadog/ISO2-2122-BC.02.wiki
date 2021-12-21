@@ -74,9 +74,17 @@ Este proyecto me ha permitido aprender a usar la herramienta GitHub y comprender
 
 # Diego Alba Ruiz
 
+Con este proyecto he aprendido todas las fases que componen el desarrollo de un software, además de emplear herramientas de versionado y gestión de proyectos.
 
 ## Competencias tecnológicas aprendidas
+
+* Empleo de git por medio del IDE NetBeans.
+* Desarrollar un proyecto en Java con módulos Maven.
+* Uso de GitHub.
+* Hacer una gestión de configuración adecuada.
 
 
 ## Competencias teóricas
 
+* Proceso de gestión de cambios y versionado.
+* Realizar una gestión de pruebas adecuada.
