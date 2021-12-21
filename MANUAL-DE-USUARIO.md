@@ -58,7 +58,7 @@ Aparece la misma ventana si intentamos establecer contactos sin seleccionar ning
 
 Además, en la primera ventana de este apartado, Seguimiento, hay un botón que sirve para actualizar los datos de la tabla.
 
-# BOTÓN 3
+# BOTÓN 3: VACUNAS
 
 Si volvemos a la ventana de inicio y pulsamos el botón “Vacunas”, aparece una ventana con varias pestañas. En la primera, podemos añadir una nueva campaña a la base de datos seleccionando el tipo de campaña en el desplegable e introduciendo los demás datos.
 
@@ -85,7 +85,7 @@ Si no hubiésemos seleccionado la campaña, nos saltaría un mensaje de error.
 ![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Vacunas%20Seleccionar%20Campa%C3%B1a%20Error.png)
 
 
-# BOTÓN 4
+# BOTÓN 4: ESTADÍSTICAS
 
 Esta opción solo está disponible para los directivos del SESCAM. Por eso, debes introducir la contraseña de seguridad para poder acceder a ellas.
 
