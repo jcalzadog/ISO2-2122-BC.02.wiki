@@ -37,22 +37,18 @@ En este apartado podemos obtener la información referente a la Gestión de la C
 
 ## [6. Gestión de la configuración](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/6.-Gesti%C3%B3n-de-la-configuraci%C3%B3n)
 
-
+En este apartado se reflejan todas las cuestiones de la Gestión de Configuración como Semantic Versioning, Proceso de Ramificación, Gestión de Liberaciones y las distintas herramientas empleadas en el proyecto.
 
 ## [7. Gestión de testing](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/7.-Gesti%C3%B3n-de-testing)
 
-
+En este apartado se explican las decisiones tomadas en relaciones a la gestión de pruebas, la tecnología utilizada y los resultados obtenidos.
 
 ## [8. Gestión del mantenimiento](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/7.-Gesti%C3%B3n-del-mantenimiento)
 
+En este apartado se detalla las diferentes partes del proceso de gestión de mantenimiento. Se han corregido defectos y se han analizado varias formas de implementación para encontrar la más óptima, entre otras cuestiones.
 
+## [Anexo 1: MANUAL DE USUARIO](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/MANUAL-DE-USUARIO)
 
-## [MANUAL DE USUARIO](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/MANUAL-DE-USUARIO)
+## [Anexo 2: AUTOEVALUACIÓN](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/AUTOEVALUACI%C3%93N)
 
-
-
-## [COMPETENCIAS ADQUIRIDAS](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/COMPETENCIAS-ADQUIRIDAS)
-
-
-
-## [AUTOEVALUACIÓN](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/AUTOEVALUACI%C3%93N)
+## [Anexo 3: COMPETENCIAS ADQUIRIDAS](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/COMPETENCIAS-ADQUIRIDAS)
