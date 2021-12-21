@@ -91,6 +91,10 @@ Esta opción solo está disponible para los directivos del SESCAM. Por eso, debe
 
 ![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Autentificacion.png)
 
+Si la contraseña no es correcta, saltará un mensaje de aviso y no le permitirá el acceso.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Estadisticas%20Error%20Contrasena.png)
+
 
 
 # ¿CÓMO EJECUTAR LA APLICACIÓN?
