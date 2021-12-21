@@ -47,8 +47,8 @@ En este apartado se explican las decisiones tomadas en relaciones a la gestión 
 
 En este apartado se detalla las diferentes partes del proceso de gestión de mantenimiento. Se han corregido defectos y se han analizado varias formas de implementación para encontrar la más óptima, entre otras cuestiones.
 
-## [Anexo 1: MANUAL DE USUARIO](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/MANUAL-DE-USUARIO)
+## [Anexo 1: MANUAL DE USUARIO](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/Anexo-1:-MANUAL-DE-USUARIO)
 
-## [Anexo 2: AUTOEVALUACIÓN](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/AUTOEVALUACI%C3%93N)
+## [Anexo 2: AUTOEVALUACIÓN](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/Anexo-2:-AUTOEVALUACI%C3%93N)
 
-## [Anexo 3: COMPETENCIAS ADQUIRIDAS](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/COMPETENCIAS-ADQUIRIDAS)
+## [Anexo 3: COMPETENCIAS ADQUIRIDAS](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/Anexo-3:-COMPETENCIAS-ADQUIRIDAS)
