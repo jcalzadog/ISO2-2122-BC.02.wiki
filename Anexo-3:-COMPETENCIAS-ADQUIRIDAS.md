@@ -22,10 +22,14 @@ Con la realización de este proyecto he conseguido tener una idea más realista 
 
 
 ## Competencias tecnológicas aprendidas
-
+* Recordar conceptos de Ingeniería del Software I.
+* Uso de git por medio del IDE NetBeans.
+* Desarrollar un proyecto en Java con módulos Maven.
+* Recordatorio de Junit.
 
 ## Competencias teóricas
-
+* Branching (proceso de ramificación) y control de versiones.
+* Gestión de pruebas.
 
 # Jesús Calzado Gonzalez 
 
