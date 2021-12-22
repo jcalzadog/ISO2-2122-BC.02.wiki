@@ -127,4 +127,6 @@ Para finalizar, el número de personas vacunas e infectadas asó como la relaci�
 
 # ¿CÓMO EJECUTAR LA APLICACIÓN?
 
-
+* Hay dos formas:
+  * Si tenemos instalada java en nuestro ordenador, con el jar.
+  * Desde consola con java -jar {nombre del jar}.
