@@ -120,7 +120,9 @@ En la siguiente pestaña, “Vacunas”, se pueden consultar todas las vacunas q
 
 ![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Estadisticas%20Vacunas.png)
 
-Para finalizar, en la pestaña “Relaciones y Previsiones” ...
+Para finalizar, el número de personas vacunas e infectadas asó como la relación entre ambas se muestra en la pestaña “Relaciones y Previsiones” además de la previsión de olas de contagio. Se selecciona la enfermedad en el desplegable de la izquierda y el intervalo de tiempo en el de la derecha. Si elegimos “semana”, se calcula la probabilidad de que haya una ola de contagios con los datos de las últimas tres semanas y si escogemos “mes” se hace el mismo cálculo con los valores de los últimos tres meses.
+
+![](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Imagenes/IU%20Estadisticas%20Relaciones%20y%20Previsiones.png)
 
 
 # ¿CÓMO EJECUTAR LA APLICACIÓN?
