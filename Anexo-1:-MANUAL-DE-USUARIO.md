@@ -127,6 +127,11 @@ Para finalizar, el número de personas vacunas e infectadas asó como la relaci�
 
 # ¿CÓMO EJECUTAR LA APLICACIÓN?
 
-* Hay dos formas: (advertencia: requiere tener instalada la máquina virtual Java versión 8 o superior)
-  * Si tenemos asociados los archivos .jar con la vm de java correctamente bastará con hacer doble click.
-  * Desde consola con java -jar {nombre del jar}.
+**ADVERTENCIA:** 
+Requiere tener instalada la máquina virtual Java versión 8 o superior.
+
+Hay dos formas: 
+* Si tenemos asociados los archivos .jar con la vm de java correctamente bastará con hacer doble click.
+* Desde consola introduciendo el comando “java -jar {nombre del jar}”.
+
+
