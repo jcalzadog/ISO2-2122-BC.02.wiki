@@ -1,3 +1,5 @@
+Reparto de puntos (100 puntos a repartir entre los miembros del grupo)
+
  | Nombre y Apellidos | Firma | Puntos |
 | -- | -- | -- |
 | MARÍA VICTORIA ALCÁZAR CLEMENTE  | 20616826V | 16.67  |
