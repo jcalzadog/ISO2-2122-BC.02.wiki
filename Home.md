@@ -43,7 +43,7 @@ En este apartado se reflejan todas las cuestiones de la Gestión de Configuraci�
 
 En este apartado se explican las decisiones tomadas en relaciones a la gestión de pruebas, la tecnología utilizada y los resultados obtenidos.
 
-## [8. Gestión del mantenimiento](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/7.-Gesti%C3%B3n-del-mantenimiento)
+## [8. Gestión del mantenimiento](https://github.com/jcalzadog/ISO2-2122-BC.02/wiki/8.-Gesti%C3%B3n-del-mantenimiento)
 
 En este apartado se detalla las diferentes partes del proceso de gestión de mantenimiento. Se han corregido defectos y se han analizado varias formas de implementación para encontrar la más óptima, entre otras cuestiones.
 
