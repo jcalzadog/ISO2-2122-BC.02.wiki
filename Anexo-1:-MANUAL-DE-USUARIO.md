@@ -1,5 +1,5 @@
 
-> ***Puede consultar el manual de usuario a continuación o descargarlo en formato PDF [aquí](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Documentacion/Manuales/manualDeUsuario.pdf).***
+> ***Puede consultar el manual de usuario a continuación o descargarlo en formato PDF [aquí](https://github.com/jcalzadog/ISO2-2122-BC.02/blob/main/Gepi/Documentacion/MANUAL%20DE%20USUARIO.pdf).***
 
 # INTRODUCCIÓN
 
