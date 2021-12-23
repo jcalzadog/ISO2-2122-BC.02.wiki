@@ -31,13 +31,17 @@ Con la realización de este proyecto he conseguido tener una idea más realista 
 * Branching (proceso de ramificación) y control de versiones.
 * Gestión de pruebas.
 
-# Jesús Calzado Gonzalez 
+# Jesús Calzado González 
+
+La herramienta más útil de todas con diferencia de las aprendidas es Maven, ya que permite gestionar las dependencias de forma que no tengas que buscarlas, simplemente dejar que se descarguen una vez las defines por primera vez. Valoro también la experiencia de trabajar en un equipo más grande, que es un escenario laboral más probable.
 
 ## Competencias tecnológicas aprendidas
-
+* Uso de Git como control de versiones y resolución de conflictos
+* Uso de Maven como gestor de compilación, dependencias y generación de informes
 
 ## Competencias teóricas
-
+* Realización de diversos planes (PUD, testing, mantenimiento)
+* Ejecución de dichos planes (sobre todo PUD)
 
 # Enrique Rubio Gonzalo
 
